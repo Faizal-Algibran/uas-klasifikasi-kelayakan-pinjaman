@@ -1,10 +1,12 @@
 import base64
 from io import BytesIO
+from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
+from django.conf import settings
 from django.shortcuts import render
 from sklearn.metrics import accuracy_score, classification_report
 from sklearn.model_selection import train_test_split
@@ -15,7 +17,8 @@ TARGET = "loan_status"
 
 
 def latih_model(max_depth=3, test_size=0.2):
-    df = pd.read_csv("data/loan_approval_dataset.csv")
+    csv_path = Path(settings.BASE_DIR) / "data" / "loan_approval_dataset.csv"
+    df = pd.read_csv(csv_path)
     df.columns = df.columns.str.strip()
     df[TARGET] = df[TARGET].astype(str).str.strip()
 

@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-=kxo=3v3=gs1#^f6@lrepu&pz3c2apg8x=uq9)l8#gd3an51gs
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["username-kamu.pythonanywhere.com", "127.0.0.1", "localhost"]
 
 
 # Application definition
