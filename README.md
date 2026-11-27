@@ -15,7 +15,7 @@ Klasifikasi menggunakan `DecisionTreeClassifier` (`scikit-learn`) dengan `max_de
 Pada pembagian data uji (854 baris), model dengan `max_depth=3` memperoleh akurasi **95,67%** beserta metrik *precision*, *recall*, dan *f1-score* serta visualisasi pohon keputusan pada aplikasi.
 
 ## Cara menjalankan
-streamlit run app.py
+Langkah instalasi pip install -r requirements.txt dan perintah python manage.py runserver
 
 ## Refleksi singkat
 - Hal yang berhasil: preprocessing pembersihan spasi nama/nilai kolom, pembagian train/test split, evaluasi metrik klasifikasi, visualisasi pohon keputusan, dan simulasi prediksi berjalan lancar di Streamlit.
